@@ -2,7 +2,12 @@
 
 Software Engineer @ Nokia and M.Sc. Computer Science student at Cracow University of Technology (B.Sc. in Computer Science, AGH University of Krakow).
 
-I focus on **embedded software, Linux systems, and hardware-adjacent engineering**. Right now I'm learning **FPGA / RTL design** and building out my own Raspberry Pi homelab.
+I focus on **embedded software, Linux systems, and hardware-adjacent engineering**.
+
+### Currently Focusing On
+- **Yocto Project** and custom Embedded Linux systems
+- **FPGA / RTL design** with Verilog and Xilinx Vivado
+- Building out my **homelab**
 
 ### Tech Stack
 
