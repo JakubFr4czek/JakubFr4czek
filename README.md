@@ -5,10 +5,16 @@ Software Engineer @ Nokia and M.Sc. Computer Science student at Cracow Universit
 I focus on **embedded software, Linux systems, and hardware-adjacent engineering**. Right now I'm learning **FPGA / RTL design** and building out my own Raspberry Pi homelab.
 
 ### Tech Stack
+
+I mainly focus on Embedded Systems:
 - **Languages:** C, C++, Python, Verilog, SQL
 - **Embedded & Hardware:** Yocto Project, Embedded Linux, Raspberry Pi, Arduino, Xilinx Vivado
-- **Tools & Infrastructure:** Git, Gerrit, Docker, Jenkins, Make, Tailscale, Artifactory
-- **Also familiar with:** Java, JavaScript, FastAPI, React, Tailwind CSS, Godot, Unity, LaTeX
+- **Tools & Infrastructure:** Git, Gerrit, Docker, Jenkins, Make, Tailscale, Artifactory, MongoDB
+
+Outside of embedded, I also have some experience with:
+- **Languages:** Java, JavaScript
+- **Web Technologies:** FastAPI, React, Tailwind CSS
+- **Game Engines:** Godot, Unity
 
 ### Selected Projects
 - **[Ekonomik Roadster](https://github.com/JakubFr4czek/Roadster)** ([demo](https://www.youtube.com/watch?v=ISzCpdcXRQk)): Arduino-based truck driving simulator built with real BMW E36 parts.
