@@ -8,7 +8,7 @@ I focus on **embedded software, Linux systems, and hardware-adjacent engineering
 - **Languages:** C, C++, Python, Verilog, SQL
 - **Embedded & Hardware:** Yocto Project, Embedded Linux, Raspberry Pi, Arduino, Xilinx Vivado
 - **Tools & Infrastructure:** Git, Gerrit, Docker, Jenkins, Make, Tailscale, Artifactory
-- **Web & Game Dev:** FastAPI, React, Godot, Unity
+- **Also familiar with:** Java, JavaScript, FastAPI, React, Tailwind CSS, Godot, Unity, LaTeX
 
 ### Selected Projects
 - **[Ekonomik Roadster](https://github.com/JakubFr4czek/Roadster)** ([demo](https://www.youtube.com/watch?v=ISzCpdcXRQk)): Arduino-based truck driving simulator built with real BMW E36 parts.
